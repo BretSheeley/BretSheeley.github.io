@@ -12,8 +12,8 @@ site_theme               : "default"
 title                    : "Bret Sheeley"
 title_separator          : "-"
 name                     : &name "Bret Sheeley"
-description              : &description "Academic Website"
-url                      : https://BretSheeley.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+description              : &description "Bret Sheeley — Assistant Professor of Accounting, University of Pittsburgh"
+url                      : https://bretsheeley.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "BretSheeley/BretSheeley.github.io"
 
@@ -23,13 +23,13 @@ repository               : "BretSheeley/BretSheeley.github.io"
 author:
   # Biographic information
   avatar           : "PittHS(1x1)123.jpg"
-  name             : "Assistant Professor of Accounting"
+  name             : "Bret Sheeley"
   pronouns         : # example: "she/her"  
-  bio              : " " # About Me
+  bio              : "Assistant Professor of Accounting, University of Pittsburgh" # About Me
   location         : "Pittsburgh, PA"
   employer         : "University of Pittsburgh"
   uri              : https://business.pitt.edu/professors/bret-sheeley/ # URL
-  email            : # "none@example.org" 
+  email            : "bss91@pitt.edu" 
 
   # Academic websites
   academia         : # URL
