@@ -1,25 +1,25 @@
 ---
-title: " "
+title: "Research"
 permalink: /research/
 ---
 
-# Research Interests:
+## Research Interests
 Using an experimental methodology to examine management control system design and its effects on the judgment and decision-making of employees, managers, and investors.
 
-# Peer-Reviewed Publications:
-- Sheeley, B. 2025. “Paying to Reduce Disparity: Financially Incentivizing Workforce Diversity and Its Effects on Managers’ Promotion Decisions and Employees’ Effort.” <i>The Accounting Review</i> 100 (2): 329-349. [Link](https://doi.org/10.2308/TAR-2023-0601)
+## Peer-Reviewed Publications
+- Sheeley, B. 2025. “Paying to Reduce Disparity: Financially Incentivizing Workforce Diversity and Its Effects on Managers’ Promotion Decisions and Employees’ Effort.” *The Accounting Review* 100 (2): 329–349. [DOI](https://doi.org/10.2308/TAR-2023-0601)
 
-- Harris, L., K. Kelly, and B. Sheeley. 2026. “Investor Judgments of Human Capital Initiatives: The Role of Initiative Type, Investor Orientation, and Financial Performance.” <i>Accounting, Organizations and Society</i> 117: 101659. [Link](https://doi.org/10.1016/j.aos.2026.101659)
+- Harris, L., K. Kelly, and B. Sheeley. 2026. “Investor Judgments of Human Capital Initiatives: The Role of Initiative Type, Investor Orientation, and Financial Performance.” *Accounting, Organizations and Society* 117: 101659. [DOI](https://doi.org/10.1016/j.aos.2026.101659)
 
-# Practitioner Publications	
-- Marsula, S., B. Sheeley, T. A. Thornock, and S. Winkelmann. 2025. “Making Upward Feedback Work Through Anonymity.” <i>Strategic Finance</i>. [Link](https://www.imatoday.org/learn/article/making-upward-feedback-work-through-anonymity)
-  
-# Working Papers
+## Practitioner Publications
+- Marsula, S., B. Sheeley, T. A. Thornock, and S. Winkelmann. 2025. “Making Upward Feedback Work Through Anonymity.” *Strategic Finance*. [Article](https://www.imatoday.org/learn/article/making-upward-feedback-work-through-anonymity)
+
+## Working Papers
 - “How Anonymity Affects Manager Response to Negative Upward Feedback: The Moderating Role of Voluntariness” with Svenja Marsula, Todd Thornock, and Sandra Winkelmann
 
-- “Pushed Out or Pulled Away? Signaling Effects of Pay-To-Quit Incentives on Employee Turnover” with Eric Chan and Todd Thornock
+- “Pushed Out or Pulled Away? Signaling Effects of Pay-to-Quit Incentives on Employee Turnover” with Eric Chan and Todd Thornock
 
-# Works in Progress:
+## Works in Progress
 - “Pay-to-Quit Incentives in Teams” with Patrick Martin and Spencer Vogrinec
 
 - “Hurdle Rates, Budget Charge Rates, and Managers’ Capital Allocation Decisions” with Steve Bachmann
