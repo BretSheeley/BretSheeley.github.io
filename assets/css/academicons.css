@@ -206,10 +206,10 @@
 .ai-ieee-square:before {
   content: "\e9b9";
 }
-.ai-ssrn:before {
+.ai-impactstory:before {
   content: "\e9cf";
 }
-.ai-ssrn-square:before {
+.ai-impactstory-square:before {
   content: "\e9aa";
 }
 .ai-inaturalist:before {
@@ -427,6 +427,12 @@
 }
 .ai-springer-square:before {
   content: "\e99b";
+}
+.ai-ssrn:before {
+  content: "\e916";
+}
+.ai-ssrn-square:before {
+  content: "\e917";
 }
 .ai-stackoverflow:before {
   content: "\e920";
