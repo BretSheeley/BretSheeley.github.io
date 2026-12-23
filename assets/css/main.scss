@@ -41,3 +41,20 @@
     "vendor/font-awesome/brands",
     "vendor/magnific-popup/magnific-popup"
 ;
+
+/* Custom polish overrides */
+.page__content h2 {
+  border-bottom: 0;
+  margin-top: 1.75em;
+  padding-bottom: 0;
+}
+
+.masthead__menu-item a[aria-current="page"],
+.masthead__menu-item.selected a {
+  font-weight: 600;
+  border-bottom: 2px solid currentColor;
+}
+
+.page__footer {
+  color: #4a5568;
+}
